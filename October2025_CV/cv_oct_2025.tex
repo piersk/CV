@@ -1,0 +1,591 @@
+% !TeX spellcheck = en_GB
+% !TeX program = pdflatex
+%
+% LuxSleek-CV 1.1 LaTeX template
+% Author: Andreï V. Kostyrka, University of Luxembourg
+%
+% 1.1: added tracking and letter-spacing for prettier lower caps, added `~` for language levels
+% 1.0: initial release
+%
+% This template fills the gap in the available variety of templates
+% by proposing something that is not a custom class, not using any
+% hard-coded settings deeply hidden in style files, and provides
+% a handful of custom command definitions that are as transparent as it gets.
+% Developed at the University of Luxembourg.
+%
+% *NOTHING IS HARCODED, and never should be.*
+%
+% Target audience: applicants in the IT industry, or business in general
+%
+% The main strength of this template is, it explicitly showcases how
+% to break the flow of text to achieve the most flexible right alignment
+% of dates for multiple configurations.
+
+\documentclass[11pt, a4paper]{article} 
+
+\usepackage[T1]{fontenc}     % We are using pdfLaTeX,
+\usepackage[utf8]{inputenc}  % hence this preparation
+\usepackage[british]{babel}  
+\usepackage[left = 0mm, right = 0mm, top = 0mm, bottom = 0mm]{geometry}
+\usepackage[stretch = 25, shrink = 25, tracking=true, letterspace=30]{microtype}  
+\usepackage{graphicx}        % To insert pictures
+\usepackage{xcolor}          % To add colour to the document
+\usepackage{marvosym}        % Provides icons for the contact details
+
+\usepackage{enumitem}        % To redefine spacing in lists
+\setlist{parsep = 0pt, topsep = 0pt, partopsep = 1pt, itemsep = 1pt, leftmargin = 6mm}
+
+\usepackage{FiraSans}        % Change this to use any font, but keep it simple
+\usepackage{scrextend}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+\definecolor{cvblue}{HTML}{304263}
+
+%%%%%%% USER COMMAND DEFINITIONS %%%%%%%%%%%%%%%%%%%%%%%%%%%
+% These are the real workhorses of this template
+\newcommand{\dates}[1]{\hfill\mbox{\textbf{#1}}} % Bold stuff that doesn’t got broken into lines
+\newcommand{\is}{\par\vskip.5ex plus .4ex} % Item spacing
+\newcommand{\smaller}[1]{{\small$\diamond$\ #1}}
+\newcommand{\headleft}[1]{\vspace*{2ex}\textsc{\textbf{#1}}\par%
+    \vspace*{-1.5ex}\hrulefill\par\vspace*{0.7ex}}
+%\newcommand{\headright}[1]{\vspace*{2.5ex}\textsc{\Large\color{cvblue}#1}\par%
+\newcommand{\headright}[1]{\vspace*{0.1ex}\textsc{\Large\color{cvblue}#1}\par%
+     \vspace*{-2ex}{\color{cvblue}\hrulefill}\par}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[colorlinks = true, urlcolor = white, linkcolor = white]{hyperref}
+
+\begin{document}
+
+% Style definitions -- killing the unnecessary space and adding the skips explicitly
+\setlength{\topskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\fboxsep}{0pt}
+\pagestyle{empty}
+\raggedbottom
+
+\begin{minipage}[t]{0.33\textwidth} %% Left column -- outer definition
+
+\colorbox{cvblue!90}{\color{white}  %% LEFT BOX
+\kern0.09\textwidth\relax% Left margin provided explicitly
+\begin{minipage}[t][\paperheight][t]{0.82\textwidth}
+\raggedright
+\vspace*{2.5ex}
+
+\Large \textbf{Piers Keegan} \normalsize 
+
+%\Medium Electronic \& Computer Engineering Student
+\Medium Electronic \& Computer Engineering Graduate
+
+% Centering without extra vertical spacing
+%\null\hfill\includegraphics[width=0.65\textwidth]{oval-transparent.png}\hfill\null
+
+%\vspace*{0.5ex} % Extra space after the picture
+
+\headleft{Contact details}
+\small % To fit more content
+\MVAt\ {\small pierskeegan@gmail.com} \\[0.4ex]
+\Mobilefone\ +353\,87\,166\,6807\\[0.5ex]
+\Mundus\ \href{https://www.linkedin.com/in/piers-k-a03aa6266/}{Linkedin} %\\[0.1ex]
+\normalsize
+
+\headleft{Education}
+\small \textbf{MEngSc Electronic \& Computer Engineering}
+\begin{itemize}
+    \item \textit{University College Dublin}
+    \item Thesis Grade: A [1:1]
+    \item 2024-25
+\end{itemize}
+
+\vspace{7.5pt}
+
+\small \textbf{BEng Electrical \& Electronic Engineering}
+\begin{itemize}
+    \item \textit{The University of Galway}
+    \item Grade: First Class Honours [1:1]
+    \item 2020-24
+\end{itemize}
+\headleft{Academic Projects}
+%
+%\small \textbf{Year 5: MEngSc Thesis}
+%\begin{itemize}
+%    \item Grade: A (80-90\%) [1:1]
+%\end{itemize}
+%
+%\vspace{4pt}
+
+\small \textbf{Year 5: Embedded Systems Projects}
+\begin{itemize}
+    \item Grades: 93\%, 74\%, 88\% [1:1]
+\end{itemize}
+
+\vspace{4pt}
+
+\small \textbf{Year 5: Software Engineering}
+\begin {itemize}
+    \item Grades: 98\%, 96\% [1:1]
+\end {itemize}
+
+\vspace{4pt}
+
+\small \textbf{Year 5: 2-Stage Miller OTA}
+\begin{itemize}
+    \item Grade: 95\% [1:1]
+\end{itemize}
+
+\vspace{4pt}
+
+\small \textbf{Year 5: Controlled DC/DC Converter}
+\begin{itemize}
+    \item Grade: 82.5\% [1:1]
+\end{itemize}
+
+\vspace{4pt}
+
+\small \textbf{Year 4: SoC Design Projects}
+\begin{itemize}
+    \item Grades: 90\%, 70\% [1:1]
+\end{itemize}
+
+\vspace{4pt}
+
+\small \textbf{Year 4: Racing Robot Project}
+\begin{itemize}
+    \item Grade: 81\% [1:1]
+\end{itemize}
+
+\vspace{4pt}
+
+\small \textbf{Year 3: FPGA Audio Effects Design}
+\begin{itemize}
+    \item Grade: 70\% [1:1]
+\end{itemize}
+
+\vspace{4pt}
+
+\small\textbf{Year 2: Theremin \& Keys Arduino MIDI Controller}
+\begin{itemize}
+    \item Grade: 75\% [1:1]
+\end{itemize}
+
+\vspace{4pt}
+
+\small\textbf{Year 1: Solar Tracker Design}
+\begin{itemize}
+    \item Grade: 83\% [1:1]
+\end{itemize}
+
+\headleft{Professional \& Technical Skills}
+\begin{itemize}
+    \item C/C++, Java, R, RISC-V \& 8051 Assembly language, Python, Bash, SQL, Tcl Programming
+    \item Linux use 
+    \item VHDL, Verilog \& SystemVerilog 
+    \item Xilinx Vivado \& Vitis 
+    \item Intel QuestaSim 
+    \item LabVIEW, MATLAB \& Simulink
+    \item LTSpice \& Cadence Virtuoso 
+    \item AutoCAD \& ProgeCAD
+    \item Soldering \& circuit prototyping
+    \item 3-D Printing
+    %\item Use of laboratory equipment \& laboratory skills 
+    \item Use of laboratory equipment 
+    %\item LibreOffice \& Microsoft Office Suite 
+    \item LibreOffice \& Microsoft Office 
+    %\item LaTeX
+    \item \LaTeX{}
+    %\item Technical report writing
+    %\item Communication and team collaboration
+    \item Agile methodology
+    \item Git 
+\end{itemize} 
+
+\end{minipage}%
+\kern0.09\textwidth\relax%%Right margin provided explicitly to stretch the colourbox
+}
+\end{minipage}% Right column
+\hskip2.5em% Left margin for the white area
+\begin{minipage}[t]{0.56\textwidth}
+\setlength{\parskip}{0.8ex}% Adds spaces between paragraphs; use \\ to add new lines without this space. Shrink this amount to fit more data vertically
+
+\vspace{2ex}
+\headright{Personal Profile}
+\small
+I am a master's degree graduand in Electronic \& Computer Engineering at UCD who is seeking a full-time role. I am passionate about electronics, software and the application of mathematics to solving problems.
+%I am a master's degree graduand in Electronic \& Computer Engineering at University College Dublin who is seeking a full-time role. I am passionate about electronics, software and the application of mathematics to solving problems.
+%I am an Electronic \& Computer Engineering student who is currently enrolled in a master's degree at University College Dublin. I am applying for graduate positions from October 2025. I am passionate about electronics, software and the application of mathematics to solving problems.
+
+\headright{Professional Engineering Experience}
+
+\normalsize
+
+\textsc{\textbf{Electronic Engineering Intern (Embedded Systems Team)}} \\
+\small
+\textit{Mbryonics Ltd.}  \dates{May-August 2024} \\
+\smaller{Experimental \& Laboratory Duties}
+\begin{addmargin}{10pt}
+\footnotesize 
+\begin{itemize}
+    \item [-] Performed power consumption analysis for a range of MCUs and compared them against one another for MCU selection.
+    \item [-] Conducted project-critical literature reviews on electromagnetics as part of a cable harness testing and prototyping project. 
+    \item [-] Created experiment procedures based on the academic literature. 
+    \item [-] Conducted experiments in a laboratory environment, making use of equipment including spectrum \& network analysers, oscilloscopes and signal generators.
+    \item[-] Wrote scripts in Python, Bash \& JavaScript for generating signals based on communication protocols (UART, I2C, CAN, etc.), analysing data and automating the experimental procedures involved in my project work.
+    \item[-] Designed, programmed \& constructed a laser interlock control system, adhering to laboratory safety regulations and standards. 
+    \item[-] Soldered, wired and modified prototyping boards and PCBs as requested by my internship supervisor. 
+\end{itemize}
+\end{addmargin}
+
+\smaller{Application and Understanding of Space Technology Standards}
+\begin{addmargin}{10pt}
+\footnotesize
+\begin{itemize}
+    \item [-] Researched relevant space technology standards such as MIL-STD, IEEE and IEC standards and factored these standards into project work.
+\end{itemize}
+\end{addmargin}
+
+\smaller{Documentation \& Presentation}
+\begin{addmargin}{10pt}
+\footnotesize
+\begin{itemize} 
+    \item[-] Documented and presented work throughout each sprint to the team in an Agile methodology working environment.
+    \item[-] Conducted project handover documentation and explanation for future work once my internship was completed. 
+\end{itemize}
+\end{addmargin}
+
+\normalsize
+ 
+\is % Item spacing -- defined in the preamble
+\textsc{\textbf{Engineering Intern (Image Processing Hardware Acceleration Team)}} \\ 
+\small
+\textit{Qualcomm Technologies Inc.}  \dates{January --April 2024} \\
+\smaller {Design, Simulation \& Presentation Duties}
+\begin{addmargin}{10pt}
+    \footnotesize
+    \begin{itemize}
+        \item[-] Developed mathematical models for image processing calculations.
+        \item[-] Generated models for image processing hardware in Verilog.
+        \item[-] Wrote testbench code in SystemVerilog for Verilog RTL code designs. 
+        \item[-] Wrote C++ programs to compare against the RTL code for testing purposes. 
+        \item[-] Presented design progress \& design reviews to the internship supervisors.
+    \end{itemize}
+\end{addmargin}
+
+\normalsize
+
+\is
+\textsc{\textbf{Electrical Engineering Intern (Data Centre Group)}} \\ 
+\small
+\textit{Ethos Engineering}  \dates{May--August 2023} \\
+\smaller {Design Team Support}
+\begin{addmargin}{10pt}
+    \footnotesize
+    \begin{itemize}
+        \item [-] Produced, reviewed \& amended AutoCAD single-line schematics. 
+        \item [-] Reviewed, amended \& wrote schedules for various power system components as part of various large-scale projects. 
+    \end{itemize}
+\end{addmargin}
+\smaller {Electrical Calculations Team Support}
+\begin{addmargin}{10pt}
+    \footnotesize
+    \begin{itemize}
+        \item [-] Used ETAP for power systems modelling and reviewed \& amended ETAP schematics on various projects.
+        \item [-] Wrote a series of courses on how to use ETAP for incoming engineers. 
+    \end{itemize}
+\end{addmargin}
+
+\normalsize
+\is
+\textsc{\textbf{Clerical Officer III (Facilities Engineering Dept.)}} \\ 
+\small
+\textit{The National Maternity Hospital} \dates {July--August 2022} \\ 
+\smaller {Performed Site Surveys}
+\begin{addmargin}{10pt}
+    \footnotesize
+    \begin{itemize}
+        \item [-] Inventoried department assets across the campus.
+        \item [-] Assessed the technical performance of assets in clinical environments. 
+        \item [-] Dimensioned sites to verify the suitability of proposed developments. 
+    \end{itemize}
+    \end{addmargin}
+\smaller {Produced Schematics in Accordance with Hospital Building Standards}
+\begin{addmargin}{10pt}
+    \footnotesize
+    \begin{itemize}
+        \item [-] Produced electrical power system distribution schematics.
+        \item [-] Populated floorplan drawings with the locations of department assets.
+        \item [-] Produced drawings of hospital properties and their internal layouts.
+        \item [-] Produced drawings of proposed developments and renovations.
+    \end{itemize}
+\end{addmargin}
+\end{minipage}
+
+
+
+
+
+
+% SECOND PAGE BELOW HERE ---------------------------------------------------------------------------
+\begin{minipage}[t]{0.33\textwidth} %% Left column -- outer definition
+
+\colorbox{cvblue!90}{\color{white}  %% LEFT BOX
+\kern0.09\textwidth\relax% Left margin provided explicitly
+\begin{minipage}[t][\paperheight][t]{0.82\textwidth}
+\raggedright
+\vspace*{1.5ex}
+
+\headleft{References}
+\small \textbf{The National Maternity Hospital} \\
+Mr. Neil Farrington, \\
+Facilities Engineering Manager, \\
+The National Maternity Hospital, \\
+Holles Street, \\
+Dublin 2, \\
+Dublin City, \\
+Co. Dublin \\
+D02 YH21 \\
+
+\vspace{10pt}
+
+\small \textbf{Mbryonics Ltd.} \\
+Mr. Ciaran McDermott, \\
+Embedded Software Engineer, \\
+Mbryonics Ltd., \\
+Westside Enterprise Park, \\
+Unit 3 Fiontarlann Teo Enterprise Centre, \\
+Bóthar le Cheile, \\
+Westside,\\
+Galway City, \\
+Co. Galway \\
+H91 EH63 \\
+
+\vspace{10pt}
+
+\small \textbf{The University of Galway} \\
+Dr. Fearghal Morgan, \\
+Lecturer \& Researcher, \\
+The Department of Electrical \& Electronic Engineering, \\
+The School of Engineering, \\ 
+The University of Galway, \\
+University Road, \\
+Galway City, \\
+Co. Galway, \\
+H91 TK33 \\ 
+
+\headleft{Other Work Experience}
+\small \textbf{Janitor} \\
+An Port Mor (2020-21) \\
+Kingfisher Gym (2019) \\
+
+\vspace{10pt}
+
+\textbf{Kitchen Porter} \\
+An Port Mor (2020-21) \\
+The Mariner (2020) \\
+The Clock Tavern (2019) \\
+The West (2018) \\
+
+\vspace{10pt}
+
+Developed a strong work ethic and got exposure to working as part of a team in fast-paced environments. \\
+
+\vspace{5pt}
+
+I have held down 2 jobs at a time while performing my duties for both as required, which I found to be a very useful experience in my academic and professional career to date. \\
+
+\vspace{10pt}
+
+\textbf{Shop Clerk} \\
+Duffy's Bookshop (2017) \\
+
+\vspace{10pt}
+
+Took stock of store inventory and served customers at the till.
+
+\end{minipage}%
+\kern0.09\textwidth\relax%%Right margin provided explicitly to stretch the colourbox
+}
+\end{minipage}% Right column
+\hskip2.5em% Left margin for the white area
+\begin{minipage}[t]{0.56\textwidth}
+%\setlength{\parskip}{0.8ex}% Adds spaces between paragraphs; use \\ to add new lines without this space. Shrink this amount to fit more data vertically
+\setlength{\parskip}{0.5ex}% Adds spaces between paragraphs; use \\ to add new lines without this space. Shrink this amount to fit more data vertically
+
+\vspace{1.25ex}
+
+\headright{Education \& Academic Interests}
+\normalsize
+\textsc{\textbf{MEngSc Subject Areas}}
+
+\vspace{-1.25ex}
+
+%\small {Selected Topics of Study:}
+
+\begin{tabular}{p{0.5\textwidth}p{0.5\textwidth}}
+    \begin{itemize}
+       \item Quantum Computing
+       \item Analog \& Mixed-Signal ICs
+       \item Power Electronics
+       \item Advanced Signal Processing
+       \item Data Science in Python
+    \end{itemize}
+        & 
+    \begin{itemize}
+        \item Digital \& Embedded Systems
+        \item Software Engineering
+        \item Electromagnetic Waves
+        \item Optimisation Techniques
+        \item Neural Engineering
+    \end{itemize} \\
+\end{tabular}
+
+\vspace{-0.5ex}
+
+\headright{Academic Project Work} 
+%
+%\small \textbf{MEngSc Thesis: Optimisation of Secrecy Rate using Quantum Deep Reinforcement Learning for UAV-Enabled Wireless Communications}
+%\footnotesize
+%\begin{addmargin}{5pt}
+%    \begin{itemize}
+%        \item Conducted a literature review on UAV-enabled wireless communications, quantum computing techniques and machine learning. 
+%        \item Mathematically modelled the system as an optimisation problem.
+%        \item Implemented a quantum DRL technique that converged on the optimal values for the large non-convex joint optimisation problem.
+%        \item Programmed a simulation with a custom Gymnasium environment and PennyLane quantum circuits using Python.
+%        \item Invited to deliver a lecture on quantum machine learning techniques by my supervisor to his research group in UCD. 
+%    \end{itemize}
+%\end{addmargin}
+
+\small \textbf{Embedded Systems Projects}
+\footnotesize
+\begin{addmargin}{5pt}
+   \begin{itemize}
+       \item Programmed a switch-controlled frequency synthesiser in 8051 assembly.
+       \item Programmed a metrology tool in C for AC \& DC measurements.
+       \item Programmed communication software in C between an accelerometer \& an ARM Cortex-M0 over a custom SPI module on an AHB on an Artix-7 FPGA.
+       \item Programmed system configuration options for a user to configure the system on the FPGA using a terminal where data was transmitted over UART. 
+   \end{itemize} 
+\end{addmargin}
+
+%\small \textbf{Analogue \& Mixed-Signal Design Projects}
+%\footnotesize
+%\begin{addmargin}{5pt}
+%    \begin{itemize}
+%        \item Designed a 2-stage Miller OTA with >120MHz GBW, 150V/$\mu$s, 65$\degree$ PM with a 2pF output capacitor.
+%        \item Achieved 1.3mW power consumption, where 1mW was the theoretical minimum power consumption and was awarded an A+ grade for the OTA project, where grading was ordered by circuit performance and power consumption. 
+%        \item Designed a feedback amplifier control system for the OTA.
+%        \item Researched an IEEE journal paper detailing a design technique for CTDSM DACs and improved upon the design.
+%        \item Simulated the improved design, yielding better results and presented my workings to a class and mixed-signal IC research group within UCD.
+%    \end{itemize}
+%\end{addmargin}
+
+\small \textbf{Software Engineering Projects}
+\footnotesize
+\begin{addmargin}{5pt}
+    \begin{itemize}
+        \item Programmed an in-terminal implementation of Solitaire in Java, making use of OOP principles and appropriate data structures. 
+        \item Programmed an in-terminal implementation of Backgammon in Java as part of a group project, using Git for version control and collaboration with other students, where Agile methods were employed for planning. 
+    \end{itemize}
+\end{addmargin}
+
+\small \textbf{Closed-Loop Controlled Synchronous Buck Converter Design \& Build}
+\footnotesize
+\begin{addmargin}{5pt}
+    \begin{itemize}
+        \item Designed, using appropriate formula \& methodologies, the properties of all of the components involved in a buck converter with a laboratory partner. 
+        \item Simulated the converter \& control system designs in LTSpice to iteratively improve upon the theoretical design. 
+        \item Constructed \& tested the converter \& error amplifier control system in the laboratory to compare results with the simulation, ensuring the specifications were completely met. 
+    \end{itemize}
+\end{addmargin}
+
+\small \textbf{System-on-Chip Design Projects}
+\footnotesize
+\begin{addmargin}{5pt}
+    \begin{itemize}
+        \item Designed a single-cycle RISC-V CPU in VHDL and wrote RISC-V assembly language code that executed and ran on the designed RISC-V.
+        \item Extended the ALU and customised the processor to support a custom RISC-V assembly instruction.
+        \item Formulated machine code for the custom assembly instruction and executed the custom instruction in a single cycle on the new RISC-V, comparing the trade-offs between the floorplan/layout of the device with the speed.  
+        \item Designed \& verified image processing FSMs in VHDL. 
+    \end{itemize}
+\end{addmargin}
+
+\small \textbf{Racing Robot Project}
+\footnotesize
+\begin{addmargin}{5pt}
+    \begin{itemize}
+        %\item Formulated a mathematical model and control system design for a line follower racing robot. 
+        \item Mathematically modelled a control system for a line follower racing robot. 
+        \item Wrote embedded C++ code of the mathematically modelled digital control system and raced the robot on an obstacle course. 
+    \end{itemize}
+\end{addmargin}
+
+\small \textbf{FPGA Audio Effects Project}
+\footnotesize
+\begin{addmargin}{5pt}
+    \begin{itemize}
+        %\item Conducted research on digital \& analog filtering techniques.
+        \item Conducted research into filtering techniques and formulated mathematical models for filter designs that correlated to audio effects pedals. 
+        \item Designed and implemented musical digital filter RTL code on a Xilinx Zedboard with a Zynq-7020 FPGA using VHDL.
+        \item Wrote embedded C code to control the various systems on-board, primarily the communication between different integrated circuits in use on the development board such as the ADC/DAC communication with the on-board ARM processor and the PL. 
+    \end{itemize}
+\end{addmargin}
+
+\small \textbf{MIDI Controller Project for Musicians with a Disability}
+\footnotesize
+\begin{addmargin}{5pt}
+    \begin{itemize}
+        \item Interviewed a music teacher who teaches students with special needs on what kinds of instruments are typically used and enjoyed the most by her students. 
+        \item Designed an Arduino-based theremin with large keys and an OLED display in 3-D printed housing that can be interfaced with any DAW over MIDI serial. 
+    \end{itemize}
+\end{addmargin}
+
+\small \textbf{Solar Tracker Design \& Simulation}
+\footnotesize
+\begin{addmargin}{5pt}
+    \begin{itemize}
+        \item Mathematically modelled \& simulated a solar tracker in Simulink \& Python.
+    \end{itemize}
+\end{addmargin}
+
+\vspace{2ex}
+\headright{Extracurricular Activities \& Hobbies}
+\small \textbf{Free \& Open-Source Software}
+\footnotesize
+\begin{addmargin}{5pt}
+    \footnotesize    
+    \begin{itemize}
+        \item I am interested in Unix-like operating systems such as Linux-based and BSD operating systems and their applications to engineering problems.
+    \end{itemize}
+\end{addmargin}
+
+%\small \textbf{Auditor \& Treasurer of the Avant-Garde Society (University of Galway)}
+%\footnotesize
+%\begin{addmargin}{5pt}
+%    \begin{itemize}
+%        \item Co-founded the society and ran events for 2 years, including twice-weekly film screenings, album exchanges, writing workshops and a group trip to Berlin. 
+%    \end{itemize}
+%\end{addmargin}
+
+%\small \textbf{Juggling}
+%\footnotesize
+%\begin{addmargin}{5pt}
+%    \begin{itemize}
+        %\item I am an avid juggler who enjoys learning new tricks and attending juggling conventions. 
+%        \item I am an avid juggler who enjoys learning new tricks at juggling conventions. 
+        %\item I have taken part in juggling events in both the University of Galway and UCD. 
+%    \end{itemize}   
+%\end{addmargin}
+
+%\small \textbf{2nd Mayo Scouts}
+%\footnotesize
+%\begin{addmargin}{5pt}
+%\footnotesize
+%    \begin{itemize}
+%        \item Attended and organised camps, trips to jamborees, hikes and charity events. 
+%        \item Acted as treasurer in the academic year 2016-17.   
+%    \end{itemize}
+%\end{addmargin}
+
+\end{minipage}
+
+\end{document}
